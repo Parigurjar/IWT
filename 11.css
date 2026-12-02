@@ -1,0 +1,27 @@
+h1 {
+    background-color: #C4B5FD;
+    padding: 8px;
+}
+
+.external {
+    color: #087F5B;
+    font-size: 16px;
+}
+
+.color {
+    color: #7C2D12;
+    background-color: #FDE68A;
+}
+
+.font {
+    font-family: 'Trebuchet MS', sans-serif;
+    font-size: 1.2em;
+}
+
+.align {
+    text-align: right;
+}
+
+p {
+    margin: 8px;
+}

@@ -1,0 +1,132 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>My Poetry Journal</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Georgia;
+    background: lavender;
+    color: darkslateblue;
+    text-align: center;
+}
+
+header {
+    background: purple;
+    color: white;
+    padding: 25px;
+}
+
+nav {
+    background: thistle;
+    padding: 15px;
+}
+
+nav a {
+    color: darkslateblue;
+    text-decoration: none;
+    margin: 15px;
+}
+
+/* Pseudo-class */
+nav a:hover {
+    color: white;
+    text-decoration: underline;
+}
+
+.container {
+    width: 80%;
+    margin: 30px auto;
+}
+
+h2::after {
+    content: " ✿";
+    color: slateblue;
+}
+
+/* Pseudo-elements */
+.poem::before {
+    content: "“";
+    font-size: 40px;
+    color: slateblue;
+}
+
+.poem::after {
+    content: " ✦";
+    color: slateblue;
+}
+
+.poem {
+    padding: 20px;
+    margin: 25px;
+    border-bottom: 1px solid thistle;
+}
+
+/* Pseudo-classes */
+.poem:hover {
+    background: white;
+}
+
+.poem:first-child {
+    border-top: 2px solid slateblue;
+}
+
+.poem:nth-child(2) {
+    color: purple;
+}
+
+footer {
+    background: purple;
+    color: white;
+    padding: 15px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Bits  of my soul</h1>
+    <p>A little world of words and feelings</p>
+</header>
+
+<nav>
+    <a href="#">Home</a>
+    <a href="#poems">My Poems</a>
+    <a href="#about">About</a>
+</nav>
+
+<div class="container" id="poems">
+    <div class="poem">
+        <h3>Somehwhere between Living and Leaving</h3>
+        I think i have long forgotten <br>
+        What peace felt like, <br>
+        what catching breath meant, <br>
+        what a life without storm felt like. <br>
+        I think, I've long forgotten <br>
+        What it meant to be calm, <br>
+        to be safe,loved, protected <br>
+        What it felt to have a shore <br>
+        to hold onto. <br>
+        I think, I've long forgoten, <br>
+        What it felt to just live, <br>
+        not exist relucatntly. <br>
+        What it felt to actually doing <br>
+        something, i wanted <br>
+        not what i had to do. <br>
+        What it felt like to hold on, <br>
+        instead to surrender all time. <br>
+
+    <h2 id="about">About My Journal</h2>
+    <p>A collection of thoughts, untold stories and emotions turned into poetry.</p>
+
+</div>
+
+<footer>
+    <p>Made by Pari </p>
+</footer>
+
+</body>
+</html>

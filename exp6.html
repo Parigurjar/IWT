@@ -1,0 +1,74 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Student Registration</title>
+</head>
+<body bgcolor="pink">
+    <h1 align="center"><font color="darkblue">STUDENT REGISTRATION FORM</font></h1>
+    <form>
+        <fieldset>
+            <legend>
+            Name: <input type="text" name="name"><br><br>
+            Email Address: <input type="email" name="email"><br><br>
+            Password: <input type="password" name="password"><br><br>
+            Phone Number: <input type="tel" name="phone"><br><br>
+            Date of Birth: <input type="date" name="dob"><br><br>
+            Gender:<br><br>
+                <input type="radio" name="gender" value="Male"> Male<br><br>
+                <input type="radio" name="gender" value="Female"> Female
+                <input type="radio" name="gender" value="Other"> Other<br><br>
+            Address:<br><br>
+            <textarea name="address" rows="3" cols="40"></textarea><br><br>
+            City: <input type="text" name="city"><br><br>
+            State:
+                <select name="state">
+                    <option>Select State</option>
+                    <option>Haryana</option>
+                    <option>Punjab</option>
+                    <option>Delhi</option>
+                    <option>Other</option>
+                </select><br><br>
+        </fieldset>
+        <br>
+        <fieldset>
+            <legend><font color="blue">Academic Information</font></legend>
+            Course:
+                <select name="course">
+                    <option>Select Course</option>
+                    <option>B.Tech CSE</option>
+                    <option>B.Tech AI/ML</option>
+                </select><br><br>
+            Year of Study:
+                <select name="year">
+                    <option>Select Year</option>
+                    <option>First Year</option>
+                    <option>Second Year</option>
+                    <option>Third Year</option>
+                    <option>Fourth Year</option>
+                </select><br><br>
+            Interests:
+                <input type="checkbox" name="interest" value="Coding"> Coding
+                <input type="checkbox" name="interest" value="Sports"> Sports
+                <input type="checkbox" name="interest" value="Art"> Art
+                <input type="checkbox" name="interest" value="Music"> Music
+                <input type="checkbox" name="interest" value="Reading"> Reading<br><br>
+        </fieldset>
+        <br>
+        <fieldset>
+            <legend><font color="blue">Additional Details</font></legend>
+            Upload Photograph: <input type="file" name="photo" accept="image/*"><br><br>
+            Preferred Contact Method:
+                <input type="radio" name="contact" value="Email"> Email
+                <input type="radio" name="contact" value="Phone"> Phone<br><br>
+            Why do you want to join this course?<br><br>
+            <textarea name="reason" rows="4" cols="50"></textarea><br><br>
+        </fieldset>
+        <br><br>
+        <div align="center">
+            <input type="submit" value="Register">
+            <input type="reset" value="Clear Form">
+        </div>
+    </form>
+</body>
+</html>

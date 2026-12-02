@@ -1,0 +1,163 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>Class Timetable</title>
+<style>
+body {
+    margin: 0;
+    font-family: Arial;
+    background: silver;
+    color: black;
+    text-align: center;
+}
+
+@keyframes welcome {
+    from { opacity: 0; transform: translateY(-30px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+header {
+    background: lightslategray;
+    color: white;
+    padding: 25px;
+    animation: welcome 2s;
+}
+
+nav {
+    background: silver;
+    padding: 15px;
+}
+
+nav a {
+    color: black;
+    text-decoration: none;
+    margin: 15px;
+    transition: 0.4s;
+}
+
+nav a:hover {
+    color: darkgray;
+    font-size: 18px;
+}
+
+.container {
+    width: 85%;
+    margin: 30px auto;
+}
+
+h2 { color: darkcyan; }
+
+.subject {
+    background: gray;
+    margin: 15px;
+    padding: 15px;
+    border-radius: 10px;
+    transition: 0.4s;
+}
+
+.subject:hover {
+    transform: scale(1.05);
+    background: dimgray;
+}
+
+@keyframes notice {
+    50% { transform: scale(1.08); }
+}
+
+.notice {
+    background: lightslategray;
+    padding: 15px;
+    margin: 20px;
+    border-radius: 10px;
+    animation: notice 2s infinite;
+}
+
+button {
+    background: slategrey;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 20px;
+    cursor: pointer;
+    transition: 0.4s;
+}
+
+button:hover {
+    background: darkgray;
+    transform: scale(1.1);
+}
+
+footer {
+    background: darkslategray;
+    color: white;
+    padding: 15px;
+    margin-top: 30px;
+}
+</style>
+</head>
+
+<body>
+<header>
+    <h1>Chitkara University</h1>
+    <p>G12 Timetable</p>
+</header>
+
+<nav>
+    <a href="#">Home</a>
+    <a href="#timetable">Timetable</a>
+    <a href="#notice">Notices</a>
+</nav>
+
+<div class="container">
+    <h2>Weekly Schedule</h2>
+
+    <div id="timetable">
+        <div class="subject">
+            <h3>Monday</h3>
+            <p>4:10 PM - LAC</p>
+            <p>5:50 PM - SPC</p>
+            <p>8:00 PM - FCS</p>
+        </div>
+
+        <div class="subject">
+            <h3>Tuesday</h3>
+            <p>4:10 PM - LAC</p>
+            <p>5:50 PM - SPC</p>
+            <p>8:00 PM - IWT</p>
+        </div>
+
+        <div class="subject">
+            <h3>Wednesday</h3>
+            <p>5:50 PM - SPC</p>
+            <p>8:00 PM - IWT</p>
+        </div>
+
+        <div class="subject">
+            <h3>Thursday</h3>
+            <p>4:10 PM - IWT</p>
+            <p>5:50 PM - SPC</p>
+            <p>8:00 PM - FCS</p>
+        </div>
+
+        <div class="subject">
+            <h3>Friday</h3>
+            <p>4:10 PM - SPC</p>
+            <p>5:50 PM - FCS</p>
+            <p>8:00 PM - IWT</p>
+        </div>
+    </div>
+
+    <h2 id="notice">Important Notice</h2>
+    <div class="notice">
+        <p>Upcoming: Internal Assessment Examinations!</p>
+    </div>
+
+    <button>View Full Schedule</button>
+</div>
+
+<footer>
+    <p>Made by Pari | Chitkara University © 2026</p>
+</footer>
+</body>
+</html>

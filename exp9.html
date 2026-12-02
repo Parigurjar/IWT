@@ -1,0 +1,96 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Student portal for college announcements, courses and student feedback.">
+    <title>Student Portal | Chitkara University</title>
+    <link rel="icon" href="chitkara.jpeg" type="image/jpeg">
+</head>
+
+<body bgcolor="ivory">
+
+    <header align="center" bgcolor="darkslategray">
+        <h1><font color="aquamarine">CHITKARA UNIVERSITY</font></h1>
+        <h2><font color="black">Student Portal</font></h2>
+        <p><font color="red">Your one-stop place for college information</font></p>
+    </header>
+
+    <nav align="center" bgcolor="cadetblue">
+        <br>
+        <a href="#home">Home</a> |
+        <a href="#announcements">Announcements</a> |
+        <a href="#courses">My Courses</a> |
+        <a href="#feedback">Feedback</a>
+        <br><br>
+    </nav>
+
+    <hr color="teal">
+
+    <main>
+
+        <section id="home">
+            <h2><font color="darkslategray">Welcome!</font></h2>
+            <p>Welcome to your student portal.</p>
+        </section>
+
+        <hr color="teal">
+
+        <section id="announcements">
+            <h2><font color="teal">Latest Announcements</font></h2>
+            <ul>
+                <li>Check your class timetable regularly for updates.</li>
+                <li>CAT 2 datesheet</li>
+            </ul>
+            <button type="button" onclick="alert('You are viewing the latest announcements.')">
+                <font color="darkgreen">View Announcements</font>
+            </button>
+        </section>
+
+        <hr color="teal">
+
+        <section id="courses">
+            <h2><font color="teal">My Courses</font></h2>
+            <p>Explore the subjects included in your course.</p>
+            <ul>
+                <li>Programming in C</li>
+                <li>Web Technologies</li>
+                <li>Mathematics</li>
+                <li>Computer Fundamentals</li>
+            </ul>
+            <button type="button" onclick="alert('Course details will be available here.')">
+                <font color="darkgreen">View Courses</font>
+            </button>
+        </section>
+
+        <hr color="teal">
+
+        <section id="feedback">
+            <h2><font color="teal">Student Feedback</font></h2>
+            <p>Share your suggestions to improve the student portal.</p>
+
+            <form>
+                <font color="darkslategray">Name:</font>
+                <input type="text" name="name" required>
+                <br><br>
+
+                <font color="darkslategray">Your Feedback:</font>
+                <br><br>
+                <textarea name="feedback" rows="4" cols="35" required></textarea>
+                <br><br>
+
+                <button type="submit">Submit Feedback</button>
+            </form>
+        </section>
+
+    </main>
+
+    <hr color="teal">
+
+    <footer align="center" bgcolor="darkslategray">
+        <p><font color="white">Created by Pari | Chitkara University © 2026</font></p>
+    </footer>
+
+</body>
+</html>
