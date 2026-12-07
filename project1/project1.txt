@@ -1,0 +1,73 @@
+Aim: Explain Client–Server Architecture and observe HTTP Requests and Responses using Browser Developer Tools.
+Program: 
+Client-server architecture is a system in which two main parts, called the client and the server, communicate with each other to exchange information and provide services.
+
+    • Client: A device or application that requests information or a service. For example, a web browser such as Google Chrome.
+    • Server: A computer or software that receives requests, processes them, and sends back the required information.
+
+For example, when we open a website such as Google, our browser acts as the client. It sends a request to Google's server. The server processes the request and sends the website's content back to the browser.
+In simple words, the client asks for something, and the server responds to that request.
+
+The client sends a request; the server processes it and returns a response.
+
+input: You give the computer instructions or data using devices like a keyboard, mouse, touchscreen, or microphone
+• Processing: The Central Processing Unit (CPU)—the computer's brain—takes that  data, reads instructions, and runs billions of calculations using tiny electrical switches called transistors (in binary code of 1s and 0s).
+• Storage: Random Access Memory (RAM) holds the data your apps are using right now, while long-term drives (SSDs or HDDs) save your files permanently.
+• Output: The computer shows or plays the result for you on a screen, through speakers, or via a printer.
+
+
+               Working of Client–Server Architecture
+The client-server system generally works in the following steps:
+    1. User sends a request: The user enters a website address in the browser or clicks a link.
+    2. Client creates a request: The browser prepares an HTTP request for the server.
+    3. Request travels through the network: The request reaches the web server using the internet or another network.
+    4. Server processes the request: The server identifies what is needed. It may access a database if required.
+    5. Server sends a response: The server returns the requested information, such as an HTML page, an image, or data.
+    6. Browser displays the result: The browser processes the response and displays the webpage to the user
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+HTTP stands for Hypertext Transfer Protocol. It is a set of rules that allows a web browser and a web server to communicate.
+When you open a webpage, the browser sends an HTTP request, and the server sends an HTTP response. This communication is called the request-response cycle.
+               What is an HTTP Request?
+An HTTP request is a message sent by the client to the server to ask for a resource or perform an operation.
+For example, when you open a webpage, the browser may send a request asking the server to provide the page's HTML file.
+An HTTP request commonly contains the following parts:
+1. Request Method: Specifies what action the client wants to perform.
+Common methods include:
+    • GET: Requests information from the server.
+    • POST: Sends data to the server, such as information entered into a form.
+    • PUT: Creates or replaces a resource, depending on the API.
+    • DELETE: Requests deletion of a resource.
+2. URL: The address of the resource being requested.
+Example: https://example.com/
+3. Headers: Provide extra information about the request, such as the browser's details, the type of content accepted, or authentication information.
+4. Body: Contains data sent with the request when needed. For example, a POST request may contain form data. GET requests usually do not need a body.
+Browser Developer Tools are built-in tools that help developers inspect and debug websites. They are available in browsers such as Google Chrome, Microsoft Edge, and Mozilla Firefox.
+The Network tab is particularly useful for observing HTTP requests and responses.
+It displays information such as:
+    • The URLs requested by the browser.
+    • The HTTP method used for each request.
+    • The status code returned by the server.
+    • The type of resource, such as document, image, or stylesheet.
+    • The time taken to complete each request.
+    • Request and response headers.
+    • The response content, when available.
+These tools help developers understand how a website loads and identify problems such as missing files, failed requests, or slow responses.
